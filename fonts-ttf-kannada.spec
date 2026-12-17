@@ -17,8 +17,7 @@ engines like pango etc.
 
 
 %prep
-#%setup
- 
+
 %build
 
 %install
